@@ -1,0 +1,4 @@
+# Editable Git install with no remote (audiobook_utilities==0.1.0)
+-e .
+mutagen==1.47.0
+setuptools==80.9.0
